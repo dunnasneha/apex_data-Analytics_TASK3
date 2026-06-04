@@ -1,0 +1,6 @@
+Metric,Value,Status,Notes
+Completeness,99.85%,✓ Good,All values present
+Uniqueness,100.00%,✓ Good,No duplicates
+Data Type Consistency,Verified,✓ Good,"11 numeric, 12 categorical columns"
+Value Range Validity,Checked,✓ Good,Key fields within expected ranges
+Outlier Presence,14.56%,⚠ Monitor,Consider investigation

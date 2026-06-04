@@ -1,0 +1,102 @@
+{
+  "Total_Orders": {
+    "Formula": "COUNT(Order_ID)",
+    "Calculation": 2988,
+    "Business_Meaning": "Total number of orders processed in the dataset period",
+    "Dashboard_Viz": "Large Number Card",
+    "Format": "Integer",
+    "Target": "Maximize"
+  },
+  "Avg_Delivery_Time_Min": {
+    "Formula": "AVG(delivery_time_mins)",
+    "Calculation": 26.13186077643909,
+    "Business_Meaning": "Average time taken to complete deliveries (from order to delivery)",
+    "Dashboard_Viz": "Gauge Chart / Large Number Card",
+    "Format": "Decimal (minutes)",
+    "Target": "Minimize",
+    "Benchmark": 30
+  },
+  "Late_Delivery_%": {
+    "Formula": "COUNT(is_late=1) / COUNT(Order_ID) * 100",
+    "Calculation": 29.35073627844712,
+    "Business_Meaning": "Percentage of orders delivered after promised/SLA time",
+    "Dashboard_Viz": "KPI Card / Trend Chart",
+    "Format": "Percentage",
+    "Target": "Minimize",
+    "Benchmark": 10,
+    "Late_Orders": "877"
+  },
+  "On_Time_Delivery_%": {
+    "Formula": "COUNT(is_late=0) / COUNT(Order_ID) * 100",
+    "Calculation": 70.64926372155288,
+    "Business_Meaning": "Percentage of orders delivered on or before promised time (SLA compliance)",
+    "Dashboard_Viz": "KPI Card / Gauge Chart",
+    "Format": "Percentage",
+    "Target": "Maximize",
+    "Benchmark": 90,
+    "On_Time_Orders": "2111"
+  },
+  "Avg_Distance_km": {
+    "Formula": "AVG(Distance_km)",
+    "Calculation": 9.668447149312863,
+    "Business_Meaning": "Average distance covered per delivery order",
+    "Dashboard_Viz": "Large Number Card / Trend",
+    "Format": "Decimal (km)",
+    "Target": "Monitor",
+    "Min_Distance": 1.5524082366562466,
+    "Max_Distance": 20.183799025948787
+  },
+  "Avg_Rider_Rating": {
+    "Formula": "AVG(Delivery_person_Ratings)",
+    "Calculation": 4.633935742971888,
+    "Business_Meaning": "Average quality/satisfaction rating of delivery riders (1-5 scale)",
+    "Dashboard_Viz": "Gauge Chart / Large Number Card",
+    "Format": "Decimal (1-5 scale)",
+    "Target": "Maximize",
+    "Benchmark": 4.0,
+    "Max_Rating": 5.0,
+    "Min_Rating": 2.5
+  },
+  "Orders_Per_Rider": {
+    "Formula": "COUNT(Order_ID) / COUNT(DISTINCT Delivery_person_ID)",
+    "Calculation": 49.8,
+    "Business_Meaning": "Average number of orders handled by each delivery rider (productivity)",
+    "Dashboard_Viz": "Large Number Card",
+    "Format": "Decimal",
+    "Target": "Maximize",
+    "Total_Riders": 60
+  },
+  "Peak_Hour_Delivery_Rate": {
+    "Formula": "COUNT(Peak_Hour_Flag=1) / COUNT(Order_ID) * 100",
+    "Calculation": 0.0,
+    "Business_Meaning": "Percentage of orders delivered during peak hours (12-2pm, 6-9pm)",
+    "Dashboard_Viz": "Percentage Card / Pie Chart",
+    "Format": "Percentage",
+    "Target": "Monitor",
+    "Peak_On_Time_%": 0
+  },
+  "Rider_Efficiency_Score": {
+    "Formula": "AVG(Delivery_Efficiency_Score) where Efficiency = (0.3*Time_Norm + 0.3*Speed_Norm + 0.4*Rating_Norm)*100",
+    "Calculation": 61.55517737617135,
+    "Business_Meaning": "Composite score (0-100) measuring overall delivery efficiency combining time, speed, and ratings",
+    "Dashboard_Viz": "Gauge Chart / Heatmap",
+    "Format": "Score (0-100)",
+    "Target": "Maximize",
+    "Benchmark": 70,
+    "Median_Score": 62.17
+  },
+  "Delivery_Productivity_Index": {
+    "Formula": "(On_Time_%*0.4 + Efficiency_Score*0.35 + Rider_Rating*0.25) where normalized to 0-100",
+    "Calculation": 72.97369628514056,
+    "Business_Meaning": "Strategic composite KPI aggregating on-time delivery, efficiency, and quality metrics",
+    "Dashboard_Viz": "Main KPI Card / Trend Chart",
+    "Format": "Score (0-100)",
+    "Target": "Maximize",
+    "Benchmark": 75,
+    "Components": {
+      "On_Time_Component": 70.64926372155288,
+      "Efficiency_Component": 61.55517737617136,
+      "Rating_Component": 92.67871485943775
+    }
+  }
+}

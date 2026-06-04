@@ -1,0 +1,11 @@
+KPI_Name,Value,Formula,Business_Meaning,Target,Benchmark,Dashboard_Visualization,Format
+Total_Orders,2988.0,COUNT(Order_ID),Total number of orders processed in the dataset period,Maximize,N/A,Large Number Card,Integer
+Avg_Delivery_Time_Min,26.13186077643909,AVG(delivery_time_mins),Average time taken to complete deliveries (from order to delivery),Minimize,30,Gauge Chart / Large Number Card,Decimal (minutes)
+Late_Delivery_%,29.35073627844712,COUNT(is_late=1) / COUNT(Order_ID) * 100,Percentage of orders delivered after promised/SLA time,Minimize,10,KPI Card / Trend Chart,Percentage
+On_Time_Delivery_%,70.64926372155288,COUNT(is_late=0) / COUNT(Order_ID) * 100,Percentage of orders delivered on or before promised time (SLA compliance),Maximize,90,KPI Card / Gauge Chart,Percentage
+Avg_Distance_km,9.668447149312863,AVG(Distance_km),Average distance covered per delivery order,Monitor,N/A,Large Number Card / Trend,Decimal (km)
+Avg_Rider_Rating,4.633935742971888,AVG(Delivery_person_Ratings),Average quality/satisfaction rating of delivery riders (1-5 scale),Maximize,4.0,Gauge Chart / Large Number Card,Decimal (1-5 scale)
+Orders_Per_Rider,49.8,COUNT(Order_ID) / COUNT(DISTINCT Delivery_person_ID),Average number of orders handled by each delivery rider (productivity),Maximize,N/A,Large Number Card,Decimal
+Peak_Hour_Delivery_Rate,0.0,COUNT(Peak_Hour_Flag=1) / COUNT(Order_ID) * 100,"Percentage of orders delivered during peak hours (12-2pm, 6-9pm)",Monitor,N/A,Percentage Card / Pie Chart,Percentage
+Rider_Efficiency_Score,61.55517737617135,AVG(Delivery_Efficiency_Score) where Efficiency = (0.3*Time_Norm + 0.3*Speed_Norm + 0.4*Rating_Norm)*100,"Composite score (0-100) measuring overall delivery efficiency combining time, speed, and ratings",Maximize,70,Gauge Chart / Heatmap,Score (0-100)
+Delivery_Productivity_Index,72.97369628514056,(On_Time_%*0.4 + Efficiency_Score*0.35 + Rider_Rating*0.25) where normalized to 0-100,"Strategic composite KPI aggregating on-time delivery, efficiency, and quality metrics",Maximize,75,Main KPI Card / Trend Chart,Score (0-100)

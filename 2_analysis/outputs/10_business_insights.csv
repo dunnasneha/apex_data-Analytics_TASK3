@@ -1,0 +1,30 @@
+ID,Category,Insight,Description,Recommendation,Impact
+1,Delivery Performance,Late Delivery Rate: 29.35%,"877 out of 2,988 orders were late. Industry benchmark is <10%.",Implement SLA monitoring system and focus on reducing delays,HIGH
+2,Delivery Performance,Average Delivery Time: 26.1 minutes,Mean delivery time is 26.1 mins. Median is 25.0 mins.,Target average delivery time of <30 minutes,MEDIUM
+3,Delivery Performance,Fast Delivery Segment: 11.81%,353 deliveries completed in ≤15 minutes,Identify practices of fast delivery riders and replicate,MEDIUM
+4,Delivery Performance,High Delivery Time Variability: σ=9.2,Standard deviation of 9.2 indicates inconsistent delivery times,Standardize delivery processes and route optimization,MEDIUM
+5,Delivery Performance,Significant Time Variance by Distance,Very Short: 30.1min | Short: 29.8min | Medium: 23.9min | Long: 22.3min,Use distance-based SLA targets,HIGH
+6,Peak Hours,Peak Order Hour: 0:00 (2988 orders),"Hour 0 has maximum orders. Peak hours (12-2pm, 6-9pm) handle 0 orders",Increase rider availability during peak hours,HIGH
+7,Peak Hours,Worst Hour: 0:00 (29.4% late),Hour 0 has the highest late delivery rate at 29.4%,Deploy additional resources during hour {worst_hour},HIGH
+8,Peak Hours,Peak Hour Late Rate: nan%,"During peak hours, nan% of orders are late vs 29.35% overall",Peak hour performance gap: +nan% - focus improvement here,MEDIUM
+9,Peak Hours,Off-Peak Efficiency: 29.35% late,Off-peak hours show 29.35% late rate (better than peak),Use off-peak metrics as operational benchmark,MEDIUM
+10,Peak Hours,Best Hour: 0:00 (29.4% late),Hour 0 has best on-time performance,Analyze operations during hour {best_hour} as best practice model,MEDIUM
+11,Rider Performance,Average Rider Rating: 4.63/5.0,"2,431 highly rated (≥4.5) | 3 poorly rated (≤2.5)",Target riders with ≤2.5 rating for retraining,HIGH
+12,Rider Performance,Elite Rider On-Time Rate: 82.9%,Riders with 4.5+ rating deliver 82.9% on-time,Incentivize riders to reach 4.5+ rating threshold,MEDIUM
+13,Rider Performance,Productivity: 49.8 orders/rider,"60 riders completed 2,988 orders (49.8 avg per rider)",Identify and mentor low-productivity riders,MEDIUM
+14,Rider Performance,"Age Impact: 18-25 most reliable, 36-45 least reliable",18-25 group: 17.2% late | 36-45 group: 39.5% late,Consider age-based training programs,LOW
+15,Rider Performance,High-Volume Riders: 761,761 riders in top 25% productivity (high engagement),Implement loyalty program for high-volume riders,MEDIUM
+16,Geographic Operations,Average Delivery Distance: 9.67 km,Average delivery covers 9.67 km (Range: 1.55-20.18 km),Optimize routing for frequent distance ranges,MEDIUM
+17,Geographic Operations,Distance-Time Correlation: 0.334,Strong correlation between distance and delivery time,Use distance for SLA time prediction model,HIGH
+18,Geographic Operations,Long-Distance Late Rate: 46.9%,Orders >75th percentile distance (13.97km) have 46.9% late rate,Adjust SLAs or pre-positioning for long-distance deliveries,MEDIUM
+19,Geographic Operations,Short-Distance Late Rate: 12.6%,Orders ≤25th percentile distance (4.66km) have 12.6% late rate,Near-distance orders should have <5% late rate,MEDIUM
+20,Geographic Operations,City Performance Gap: Semi-Urban (100.0%) vs Urban (17.0%),Performance varies by city. Gap: 83.0%,Share best practices from {best_city} to other cities,MEDIUM
+21,Operational Efficiency,Multiple Deliveries Impact: 34.0% vs 19.2% late,Multi-delivery trips: 34.0% late | Single delivery: 19.2% late,Multi-delivery strategy impact: +14.8%,HIGH
+22,Operational Efficiency,Best Vehicle Type: electric_scooter,"Vehicle late rates: {'electric_scooter': 22.624434389140273, 'motorcycle': 33.276643990929706, 'scooter': 23.928215353938185}",Prioritize electric_scooter for deliveries,MEDIUM
+24,Operational Efficiency,Festival Impact on Operations,"Late rates during festivals: {'No': 28.297362110311752, 'Yes': 100.0}",Increase resources during festival periods,MEDIUM
+25,Operational Efficiency,Worst Day: Sunday (33.3% late),"Late rates by day: {'Monday': 27.20763723150358, 'Tuesday': 25.0, 'Wednesday': 33.064516129032256, 'Thursday': 26.46370023419204, 'Friday': 31.527093596059114, 'Saturday': 28.255528255528255, 'Sunday': 33.2541567695962}",Focus improvement on Sunday,MEDIUM
+26,Strategic,On-Time Performance Target,Current: 70.6% on-time | Target: 95% on-time,Gap: {gap:.1f}% - implement improvement initiatives,HIGH
+27,Strategic,Customer Satisfaction Impact,Late deliveries reduce customer satisfaction and repeat orders,Reducing late rate from {late_rate:.1f}% to 10% could increase retention by 15-20%,HIGH
+28,Strategic,Rider Quality Assessment,Average rating 4.63/5.0 suggests quality issues with some riders,Implement rider training and performance management programs,MEDIUM
+29,Strategic,Delivery Time Efficiency,Mean delivery time 26.1min. Each 5% improvement saves ~1.3 minutes per delivery,Route optimization could save 15-20% delivery time,MEDIUM
+30,Strategic,Operational Scalability,"Processing 2,988 orders with 60 riders. Productivity: 49.8 orders/rider",Current operations support ~{orders_per_rider*100:.0f} orders at {len(df)} baseline,MEDIUM

@@ -1,0 +1,15 @@
+Column,Description,Business_Significance
+Delivery_person_ID,Unique identifier for delivery rider/person,Medium
+Delivery_person_Age,Age of the delivery rider - affects performance & efficiency,Medium
+Delivery_person_Ratings,Average rating of delivery person (1-5 scale) - quality metric,High
+Restaurant_latitude,Geographic latitude of restaurant origin point,Medium
+Restaurant_longitude,Geographic longitude of restaurant origin point,Medium
+Delivery_location_latitude,Geographic latitude of delivery destination,Medium
+Delivery_location_longitude,Geographic longitude of delivery destination,Medium
+Order_Date,Date and time when order was placed - temporal analysis,High
+delivery_time_mins,Total delivery time in minutes - key performance indicator,High
+Type_of_vehicle,Vehicle used for delivery (bike/car/scooter) - affects capacity,High
+multiple_deliveries,Number of orders delivered in single trip - efficiency metric,High
+Festival,Special festival or holiday - seasonal impact on performance,Medium
+City,City where delivery occurred - geographic analysis,Medium
+is_late,Binary flag if delivery was late (target variable for ML),High

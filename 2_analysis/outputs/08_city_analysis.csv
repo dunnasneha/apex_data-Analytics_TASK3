@@ -1,0 +1,4 @@
+City,Orders,Avg_Time_min,Late_Rate_%,Avg_Rating
+Metropolitian,2208,27.17,33.29,4.62
+Urban,677,22.81,16.99,4.68
+Semi-Urban,11,50.18,100.0,4.44

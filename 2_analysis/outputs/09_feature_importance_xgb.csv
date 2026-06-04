@@ -1,0 +1,11 @@
+Feature,Importance
+delivery_time_mins,1.0
+Distance_km,0.0
+Delivery_person_Ratings,0.0
+Delivery_person_Age,0.0
+Order_Hour,0.0
+Delivery_Speed_kmh,0.0
+Type_of_vehicle,0.0
+Peak_Hour_Flag,0.0
+Is_Weekend,0.0
+multiple_deliveries,0.0

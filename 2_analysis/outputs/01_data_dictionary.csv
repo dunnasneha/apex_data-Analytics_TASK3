@@ -1,0 +1,27 @@
+Column,Data Type,Non-Null Count,Null Count,Null %,Unique Values,Sample Values,Statistics
+ID,object,2988,0,0.00%,2988,['0xb379' '0x5d6d' '0x2288'],{}
+Delivery_person_ID,object,2988,0,0.00%,60,['BANGRES18DEL02' 'BANGRES19DEL01' 'BANGRES09DEL03'],{}
+Delivery_person_Age,int64,2988,0,0.00%,20,[34 23 32],"{'min': 20, 'max': 39, 'mean': 29.465528781793843, 'median': 30.0, 'std': 5.792571390658647}"
+Delivery_person_Ratings,float64,2988,0,0.00%,24,[4.5 4.4 4. ],"{'min': 2.5, 'max': 5.0, 'mean': 4.633935742971888, 'median': 4.7, 'std': 0.32309751454393704}"
+Restaurant_latitude,float64,2988,0,0.00%,20,[12.913041 12.914264 12.934179],"{'min': 12.906229, 'max': 13.029198, 'mean': 12.955615926372154, 'median': 12.970221, 'std': 0.029752973513569248}"
+Restaurant_longitude,float64,2988,0,0.00%,20,[77.683237 77.6784   77.615797],"{'min': 77.570997, 'max': 77.699386, 'mean': 77.6345225324632, 'median': 77.640489, 'std': 0.033497408159538423}"
+Delivery_location_latitude,float64,2988,0,0.00%,220,[13.043041 12.924264 13.024179],"{'min': 12.916229, 'max': 13.159198, 'mean': 13.017891696117804, 'median': 13.015662, 'std': 0.04648534856037331}"
+Delivery_location_longitude,float64,2988,0,0.00%,220,[77.813237 77.6884   77.705797],"{'min': 77.580997, 'max': 77.829386, 'mean': 77.69679830220883, 'median': 77.695396, 'std': 0.0495886411900011}"
+Order_Date,datetime64[ns],2988,0,0.00%,36,"<DatetimeArray>
+['2022-03-25 00:00:00', '2022-03-19 00:00:00', '2022-03-16 00:00:00']
+Length: 3, dtype: datetime64[ns]",{}
+Time_Orderd,object,2988,0,0.00%,176,"[datetime.time(19, 45) datetime.time(8, 30) datetime.time(21, 20)]",{}
+Time_Order_picked,object,2988,0,0.00%,191,"[datetime.time(19, 50) datetime.time(8, 45) datetime.time(21, 35)]",{}
+Weatherconditions,object,2988,0,0.00%,6,['conditions Stormy' 'conditions Sandstorms' 'conditions Windy'],{}
+Road_traffic_density,object,2988,0,0.00%,4,['Jam' 'Low' 'Medium'],{}
+Vehicle_condition,int64,2988,0,0.00%,3,[2 0 1],"{'min': 0, 'max': 2, 'mean': 0.9745649263721553, 'median': 1.0, 'std': 0.8191029687323206}"
+Type_of_order,object,2988,0,0.00%,4,['Snack' 'Drinks' 'Buffet'],{}
+Type_of_vehicle,object,2988,0,0.00%,3,['scooter' 'motorcycle' 'electric_scooter'],{}
+multiple_deliveries,int64,2988,0,0.00%,4,[1 0 2],"{'min': 0, 'max': 3, 'mean': 0.7392904953145917, 'median': 1.0, 'std': 0.5627385617988242}"
+Festival,object,2970,18,0.60%,2,['No' 'Yes'],{}
+City,object,2896,92,3.08%,3,['Metropolitian' 'Urban' 'Semi-Urban'],{}
+Time_taken(min),object,2988,0,0.00%,45,['(min) 33' '(min) 26' '(min) 47'],{}
+delivery_time_mins,int64,2988,0,0.00%,45,[33 26 47],"{'min': 10, 'max': 54, 'mean': 26.13186077643909, 'median': 25.0, 'std': 9.176140566310872}"
+weather_clean,object,2988,0,0.00%,6,['Stormy' 'Sandstorms' 'Windy'],{}
+is_late,int64,2988,0,0.00%,2,[1 0],"{'min': 0, 'max': 1, 'mean': 0.2935073627844712, 'median': 0.0, 'std': 0.45544507008429014}"
+distance_km,float64,2988,0,0.00%,14,[20.18  1.55 13.97],"{'min': 1.55, 'max': 20.18, 'mean': 9.668601070950468, 'median': 9.32, 'std': 5.585516804682046}"

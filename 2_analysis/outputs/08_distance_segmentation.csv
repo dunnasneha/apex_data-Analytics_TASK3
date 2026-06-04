@@ -1,0 +1,5 @@
+Distance_Category,Orders,Avg_Time_min,Late_Rate_%,Avg_Rating
+Long,263,30.06,47.53,4.6
+Medium,1085,29.81,44.98,4.59
+Short,806,23.86,18.73,4.69
+Very_Short,834,22.31,13.55,4.65

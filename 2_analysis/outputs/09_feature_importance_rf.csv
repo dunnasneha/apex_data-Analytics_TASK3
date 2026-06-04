@@ -1,0 +1,11 @@
+Feature,Importance
+delivery_time_mins,0.7181171883726175
+Delivery_person_Ratings,0.12432721484807864
+Distance_km,0.05070949948783101
+Delivery_Speed_kmh,0.05006955616406918
+multiple_deliveries,0.03936927490551343
+Delivery_person_Age,0.015184571646111056
+Type_of_vehicle,0.002022119990869275
+Is_Weekend,0.00020057458490986072
+Order_Hour,0.0
+Peak_Hour_Flag,0.0
